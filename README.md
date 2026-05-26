@@ -1,2 +1,3 @@
 # PZEM-esp32s3-display
 使用PZEM-004t来读取电压电流数据，数据给esp32s3在OLED显示电压电流功率等数据
+PZEM使用时接3.3V供电，在数据收集那一端电容多的那一边接220v交流电，另一边接测量电流的交流电流互感器，在本例程中PZEM的TX接GPIO15，RX接GPIO16。OLED的SCL接GPIO4，SDA接GPIO5.
