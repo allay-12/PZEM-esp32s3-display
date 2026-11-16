@@ -1,0 +1,15 @@
+menu "PZEM network settings"
+
+    config PZEM_WIFI_SSID
+        string "Wi-Fi SSID"
+        default ""
+
+    config PZEM_WIFI_PASSWORD
+        string "Wi-Fi password"
+        default ""
+
+    config PZEM_JAVA_SERVER_IP
+        string "Java server IPv4 address"
+        default ""
+
+endmenu

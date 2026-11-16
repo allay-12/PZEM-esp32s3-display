@@ -1,3 +1,7 @@
-build/
-sdkconfig
-sdkconfig.old
+/esp32-firmware/build/
+/esp32-firmware/sdkconfig
+/esp32-firmware/sdkconfig.old
+/java-desktop/target/
+/java-desktop/NILM_History_Data.csv
+/.vscode/
+/*/.vscode/
